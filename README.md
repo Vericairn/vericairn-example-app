@@ -2,7 +2,7 @@
 
 > **A demonstration.** This is not a customer product.
 
-`tally` counts what text holds. It is the tiny example product that [Vericairn](https://github.com/Vericairn/vericairn)'s public example estate, [vericairn-example-estate](https://github.com/Vericairn/vericairn-example-estate), manages end to end: each change after this starting point comes from a work order in that estate, carried by an agent's recorded run, reviewed by another principal and accepted before it ships.
+`tally` counts what text holds. It is the tiny example product that [Vericairn](https://github.com/Vericairn/vericairn)'s public example estate, [vericairn-example-estate](https://github.com/Vericairn/vericairn-example-estate), manages end to end: each change to tally's code and tests after this starting point comes from a work order in that estate, carried by an agent's recorded run, reviewed by another principal and accepted before it ships, and each release is built there from an exact commit, reviewed and accepted before the operator role publishes it. Changes to how tally builds, tests, ships or is used (its workflows, its build and project settings, and this README's usage text) go through that estate too, while the license and this README's description of the repository are kept current from Vericairn's estate by reviewed pull request.
 
 ```sh
 printf 'one two\nthree\n' > notes.txt
