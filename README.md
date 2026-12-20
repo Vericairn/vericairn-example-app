@@ -1,6 +1,6 @@
 # vericairn-example-app
 
-> **A demonstration, under construction for the Vericairn 0.9.0 launch.** This is not a customer product.
+> **A demonstration.** This is not a customer product.
 
 `tally` counts what text holds. It is the tiny example product that [Vericairn](https://github.com/Vericairn/vericairn)'s public example estate, [vericairn-example-estate](https://github.com/Vericairn/vericairn-example-estate), manages end to end: each change after this starting point comes from a work order in that estate, carried by an agent's recorded run, reviewed by another principal and accepted before it ships.
 
